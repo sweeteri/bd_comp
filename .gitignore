@@ -1,0 +1,29 @@
+# Restricted EPOP / PestCLEF source data (redistribution is not permitted by data/LICENSE)
+/data/*
+!/data/README.md
+!/data/LICENSE
+
+# Generated predictions and submission artifacts; keep local for evaluation/upload
+/submission.csv
+/baseline_predictions*.json
+/retrieval_predictions*.json
+/tba_dispersed_*.json
+
+# Derived report with corpus surface-form examples
+/corpus_report.md
+
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter and editor/OS temporary files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.log
